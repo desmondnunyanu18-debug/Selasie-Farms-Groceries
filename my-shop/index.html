@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Selasie Farms &amp; Groceries | From Our Farms to Your Table</title>
+
+    <meta name="description" content="Selasie Farms & Groceries — From Our Farms to Your Table. Explore our range of food products.">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container nav">
+
+            <a href="index.html" class="logo">
+                Selasie Farms <span>&amp;</span> Groceries
+            </a>
+
+            <button class="nav-toggle" aria-label="Toggle menu">
+                ☰
+            </button>
+
+            <nav class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <button class="cart-btn" data-cart-open aria-label="Open cart">
+                Cart <span class="badge" data-cart-count>0</span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-inner">
+
+                <div class="hero-text">
+
+                    <p class="eyebrow">
+                        Selasie Farms &amp; Groceries
+                    </p>
+
+                    <h1>
+                        From Our Farms to Your Table.
+                    </h1>
+
+                    <p class="lead">
+                        Discover quality food products for your everyday meals.
+                        Explore our range and bring the goodness of Selasie
+                        Farms &amp; Groceries into your home.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="shop.html" class="btn">
+                            Shop Our Products
+                        </a>
+
+                        <a href="#featured" class="btn btn-ghost">
+                            Featured Products
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="hero-art" aria-hidden="true">
+                    <div class="blob b1"></div>
+                    <div class="blob b2"></div>
+                    <div class="blob b3"></div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Benefits Section -->
+        <section class="perks">
+            <div class="container perks-grid">
+
+                <div>
+                    <strong>Quality Products</strong>
+                    <span>Products for your everyday needs</span>
+                </div>
+
+                <div>
+                    <strong>Great Variety</strong>
+                    <span>Discover a range of food products</span>
+                </div>
+
+                <div>
+                    <strong>Selasie Farms</strong>
+                    <span>Bringing goodness to your table</span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Featured Products -->
+        <section class="section" id="featured">
+            <div class="container">
+
+                <div class="section-head">
+                    <h2>Featured Products</h2>
+
+                    <a href="shop.html" class="link">
+                        View All →
+                    </a>
+                </div>
+
+                <div class="grid" id="featured-grid"></div>
+
+            </div>
+        </section>
+
+
+        <!-- Product Categories -->
+        <section class="section section-alt">
+            <div class="container">
+
+                <div class="section-head">
+                    <h2>Shop by Category</h2>
+                </div>
+
+                <div class="category-grid" id="category-grid"></div>
+
+            </div>
+        </section>
+
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <div class="container about">
+
+                <h2>About Selasie Farms &amp; Groceries</h2>
+
+                <p>
+                    At Selasie Farms &amp; Groceries, we offer a variety
+                    of food products to meet the everyday needs of our
+                    customers. Our goal is to make it easier for you to
+                    discover and access the products you love.
+                </p>
+
+                <p>
+                    From our farms to your table, thank you for choosing
+                    Selasie Farms &amp; Groceries.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <p>
+                &copy; <span id="year"></span>
+                Selasie Farms &amp; Groceries.
+                All rights reserved.
+            </p>
+
+            <p>
+                From Our Farms to Your Table.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- Shopping Cart Overlay -->
+    <div class="cart-overlay" data-cart-close></div>
+
+    <!-- Shopping Cart Drawer -->
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
+
+        <div class="cart-head">
+            <h2>Your Cart</h2>
+
+            <button class="icon-btn" data-cart-close aria-label="Close cart">
+                ✕
+            </button>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-bottom">
+
+            <div class="cart-total">
+                <strong>Subtotal</strong>
+                <strong id="cart-subtotal">GH₵0.00</strong>
+            </div>
+
+            <button class="btn btn-block" id="checkout-btn" disabled>
+                Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- JavaScript Files -->
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/home.js"></script>
+
+</body>
+</html>
